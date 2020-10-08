@@ -1,4 +1,4 @@
-# Documentacion - [HERE](https://docs.google.com/document/d/1T90wKjqUW92BKLKaSmTtVrybXB39WrlWwp35Nw6nuH0/edit?usp=sharing)
+# Documentacion - [HERE](https://drive.google.com/file/d/1vNUrYJZjpmBsTqIEas3k086z8W7Kg2qN/view?usp=sharing)
 # Metricas 
 * A. Velocidad Objetivo.
 > Suma de los Story Points de todos los items del Product Backlog, inicialmente incluidos en el sprint.
